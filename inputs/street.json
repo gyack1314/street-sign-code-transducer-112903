@@ -1,0 +1,69 @@
+{
+  "entries": [
+    {
+      "id": "w",
+      "zone": "west",
+      "code": "W17-A"
+    },
+    {
+      "id": "e",
+      "zone": "east",
+      "code": "E17-A"
+    }
+  ],
+  "targets": {
+    "pocket": {
+      "chars": 3,
+      "zoneBadge": false
+    },
+    "badge": {
+      "chars": 3,
+      "zoneBadge": true
+    },
+    "wide": {
+      "chars": 5,
+      "zoneBadge": false
+    }
+  },
+  "events": [
+    [
+      "mount",
+      "west",
+      "w",
+      "17A"
+    ],
+    [
+      "intake",
+      "O1",
+      "17A",
+      "west"
+    ],
+    [
+      "propose",
+      "east",
+      "17A"
+    ],
+    [
+      "resolve",
+      "17A"
+    ],
+    [
+      "choose",
+      "east"
+    ],
+    [
+      "lookup",
+      "O1"
+    ]
+  ],
+  "revision": {
+    "entry": "w",
+    "newCode": "W19-A",
+    "oldCode": "W17-A"
+  },
+  "cases": [
+    "Ｗ１７－Ａ",
+    "17A",
+    "E17-A"
+  ]
+}

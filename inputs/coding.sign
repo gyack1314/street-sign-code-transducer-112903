@@ -1,0 +1,10 @@
+zone west
+entry W17 suffix A
+alias Ｗ１７－Ａ = W17-A
+short W17-A -> 17A
+zone east
+entry E17 suffix A
+short E17-A -> 17A
+canonical with zone prefix
+label pocket length 3
+label wide length 5
